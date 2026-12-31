@@ -2,8 +2,6 @@
 
 **Technology Leader | Entrepreneur | Innovator | Strategist | Architect | Engineer**
 
-*Building technology, developing people, transforming organizations.*
-
 ## Overview
 
 I'm a technology leader, entrepreneur, architect, and hands-on engineer specializing in organizational transformation, technology strategy, product innovation, security, and automation.
