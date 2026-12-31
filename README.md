@@ -4,6 +4,8 @@
 
 *Building technology, developing people, transforming organizations.*
 
+## Overview
+
 I'm a technology leader, entrepreneur, architect, and hands-on engineer specializing in organizational transformation, technology strategy, product innovation, security, and automation.
 
 My career spans driving enterprise-wide technology change, leading technical initiatives involving hundreds of engineers at Microsoft, transforming the technology infrastructure of a sovereign nation, and co-founding a security technology company that was successfully acquired by SHI International.
